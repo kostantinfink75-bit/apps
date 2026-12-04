@@ -1,4 +1,7 @@
-# CMF Watch Pro 2 apps
+git checkout -b road-dash
+git add apps/road-dash
+git commit -m "Add Road Dash"
+git push origin road-dash# CMF Watch Pro 2 apps
 
 Community apps for the CMF Watch Pro 2, as listed in the [FMC store](https://fmc.freethinkel.dev/apps). Each app is a
 Rust crate under `apps/`, built with [cmf-watch-sdk](https://github.com/cmf-tech-community/cmf-watch-sdk). Open a pull
